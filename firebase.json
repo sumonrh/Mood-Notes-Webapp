@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "my-moods",
+    "site": "cozy-sanctuary-2026",
     "public": "dist",
     "ignore": [
       "firebase.json",
